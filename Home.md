@@ -1,0 +1,1 @@
+This will be a project using Python and Django to experiment with the implementation of distributed systems. The client will be a bare-bones web front-end that accepts tweets, maps them to any hashtags contained, and are then searchable by those hashtags. 
